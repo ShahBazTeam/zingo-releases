@@ -6,7 +6,9 @@
 
 ### فیلم و سریال، بدون دردسر 🎬
 
-برنامه اندرویدی فیلم و سریال با **زیرنویس فارسی**، پخش آنلاین روان و دانلود پرسرعت
+برنامه اندرویدی فیلم و سریال **بدون سانسور** با **زیرنویس فارسی**، پخش آنلاین روان و دانلود پرسرعت
+
+> 🔓 **بدون سانسور، بدون حذف صحنه** — فیلم و سریال رو همون‌طور که ساخته شده ببین.
 
 [![دانلود زینگو](https://img.shields.io/badge/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D8%B2%DB%8C%D9%86%DA%AF%D9%88-v1.5.1-FFA62B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ShahBazTeam/zingo-releases/raw/refs/heads/main/Zingo-v1.5.1.apk)
 [![سایت رسمی](https://img.shields.io/badge/%D8%B3%D8%A7%DB%8C%D8%AA%20%D8%B1%D8%B3%D9%85%DB%8C-zingo--official.vercel.app-111111?style=for-the-badge)](https://zingo-official.vercel.app/)
@@ -20,6 +22,7 @@
 
 ## ✨ چرا زینگو؟
 
+- 🔓 **بدون سانسور** — نسخه کامل و بدون حذف صحنه، با زیرنویس فارسی
 - 🎞️ **آرشیو فیلم و سریال** — سینمایی جدید، ادامه تماشا، برترین‌های IMDB و دسته‌بندی مرتب
 - ▶️ **پخش آنلاین روان** — کیفیت 480 و 720 با x264، مناسب اینترنت ضعیف
 - 💬 **زیرنویس چسبیده فارسی** — با پلیر داخلی، بدون تنظیم اضافه
@@ -30,8 +33,12 @@
 ## 📱 نمای داخل اپ
 
 <div align="center">
-<img src="https://zingo-official.vercel.app/assets/screen1-360.webp" width="220" alt="صفحه اصلی زینگو">
-<img src="https://zingo-official.vercel.app/assets/screen2-360.webp" width="220" alt="صفحه پخش زینگو">
+<img src="screenshots/1-home.jpg" width="180" alt="همه‌چی یه‌جا">
+<img src="screenshots/2-detail.jpg" width="180" alt="اطلاعات کامل هر عنوان">
+<img src="screenshots/3-episodes.jpg" width="180" alt="فصل به فصل، قسمت به قسمت">
+<img src="screenshots/4-player.jpg" width="180" alt="پلیر حرفه‌ای">
+<img src="screenshots/5-search.jpg" width="180" alt="جست‌وجوی سریع">
+<img src="screenshots/6-library.jpg" width="180" alt="کتابخانه شخصی تو">
 </div>
 
 ## 🚀 نصب در ۳ قدم
