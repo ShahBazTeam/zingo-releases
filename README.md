@@ -10,7 +10,7 @@
 
 > 🔓 **بدون سانسور، بدون حذف صحنه** — فیلم و سریال رو همون‌طور که ساخته شده ببین.
 
-[![دانلود زینگو](https://img.shields.io/badge/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D8%B2%DB%8C%D9%86%DA%AF%D9%88-v1.5.4-FFA62B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ShahBazTeam/zingo-releases/raw/refs/heads/main/Zingo-v1.5.4.apk)
+[![دانلود زینگو](https://img.shields.io/badge/%D8%AF%D8%A7%D9%86%D9%84%D9%88%D8%AF%20%D8%B2%DB%8C%D9%86%DA%AF%D9%88-v1.5.5-FFA62B?style=for-the-badge&logo=android&logoColor=white)](https://github.com/ShahBazTeam/zingo-releases/raw/refs/heads/main/Zingo-v1.5.5.apk)
 [![سایت رسمی](https://img.shields.io/badge/%D8%B3%D8%A7%DB%8C%D8%AA%20%D8%B1%D8%B3%D9%85%DB%8C-zingo--official.vercel.app-111111?style=for-the-badge)](https://zingo-official.vercel.app/)
 [![تلگرام](https://img.shields.io/badge/%D8%AA%D9%84%DA%AF%D8%B1%D8%A7%D9%85-ShahBaz__Team__ir-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/ShahBaz_Team_ir)
 
@@ -43,7 +43,7 @@
 
 ## 🚀 نصب در ۳ قدم
 
-1. فایل **[Zingo-v1.5.4.apk](https://github.com/ShahBazTeam/zingo-releases/raw/refs/heads/main/Zingo-v1.5.4.apk)** رو دانلود کن.
+1. فایل **[Zingo-v1.5.5.apk](https://github.com/ShahBazTeam/zingo-releases/raw/refs/heads/main/Zingo-v1.5.5.apk)** رو دانلود کن.
 2. «نصب برنامه‌های ناشناخته» رو برای مرورگرت فعال کن.
 3. فایل رو باز کن و «نصب» رو بزن؛ تمام شد!
 
@@ -53,7 +53,7 @@
 
 | | |
 |---|---|
-| نسخه | 1.5.4 (کد 22) |
+| نسخه | 1.5.5 (کد 23) |
 | حجم | حدود ۳.۵ مگابایت |
 | اندروید | ۷ به بالا |
 | پکیج | `ir.zingo.app` |
@@ -63,7 +63,7 @@
 <summary>🔐 SHA256 فایل (برای کاربران حرفه‌ای)</summary>
 
 ```
-3607A5CDD727B8A9547084FAC7A4DC53FE1D683B775395BB6F963AB1F3BB5F41
+716EAE2CB57CDC0BF19D230487D07E9F112B646B0D7ACCA6AE9AA6DB1D71D621
 ```
 
 </details>
