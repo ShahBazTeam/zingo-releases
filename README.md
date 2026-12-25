@@ -34,9 +34,9 @@
 
 <div align="center">
 <img src="screenshots/1-home.jpg" width="180" alt="همه‌چی یه‌جا">
-<img src="screenshots/2-detail.jpg" width="180" alt="اطلاعات کامل هر عنوان">
-<img src="screenshots/3-episodes.jpg" width="180" alt="فصل به فصل، قسمت به قسمت">
-<img src="screenshots/4-player.jpg" width="180" alt="پلیر حرفه‌ای">
+<img src="screenshots/2-detail.jpg" width="180" alt="پلیر حرفه‌ای">
+<img src="screenshots/3-episodes.jpg" width="180" alt="اطلاعات کامل هر عنوان">
+<img src="screenshots/4-player.jpg" width="180" alt="فصل به فصل، قسمت به قسمت">
 <img src="screenshots/5-search.jpg" width="180" alt="جست‌وجوی سریع">
 <img src="screenshots/6-library.jpg" width="180" alt="کتابخانه شخصی تو">
 </div>
